@@ -4,51 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Sathish Mangati is a Berlin based mechanical engineer working across data analysis, automotive quality and production. Power BI, SQL, Python and Excel, with experience at Continental, Tesla and BMW Group.">
+<meta name="description" content="Portfolio of Sathish Mangati, Berlin based mechanical engineer and data analyst. Projects in SQL, Python, Power BI and computer vision, with experience at Continental, Tesla and BMW Group.">
 <link rel="icon" href="data:,">
-<title>Sathish Mangati | Mechanical Engineer, Data and Quality</title>
+<title>Sathish Mangati | Data Projects, Quality and Production</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   color-scheme:light dark;
-  --bg:#eef1f5;
-  --bg-2:#e3e9f1;
-  --panel:#ffffff;
-  --panel-2:#f7f9fc;
-  --ink:#101a2c;
-  --ink-2:#43536b;
-  --ink-3:#6b7a90;
-  --line:#cbd5e2;
-  --line-strong:#101a2c;
-  --blue:#0b4fd6;
-  --blue-deep:#0a2e6e;
-  --blue-soft:#dbe7fd;
-  --orange:#e4570b;
-  --orange-soft:#fde8dc;
-  --green:#117a4c;
+  --bg:#eef1f5;--bg-2:#e3e9f1;--panel:#ffffff;--panel-2:#f7f9fc;
+  --ink:#101a2c;--ink-2:#43536b;--ink-3:#6b7a90;
+  --line:#cbd5e2;--line-strong:#101a2c;
+  --blue:#0b4fd6;--blue-deep:#0a2e6e;--blue-soft:#dbe7fd;
+  --orange:#e4570b;--orange-soft:#fde8dc;--green:#117a4c;--green-soft:#dcf2e7;
+  --violet:#6d3bd1;--violet-soft:#e9e1fb;
   --grid:rgba(11,79,214,.10);
   --shadow:0 18px 45px rgba(16,26,44,.13);
   --radius:18px;
 }
 @media (prefers-color-scheme:dark){
   :root{
-    --bg:#0a101d;
-    --bg-2:#0e1626;
-    --panel:#121c2e;
-    --panel-2:#0f192a;
-    --ink:#e9eff8;
-    --ink-2:#b6c3d6;
-    --ink-3:#8fa0b8;
-    --line:#2a3a54;
-    --line-strong:#e9eff8;
-    --blue:#6ea8ff;
-    --blue-deep:#9dc2ff;
-    --blue-soft:#1b2f52;
-    --orange:#ff8a4c;
-    --orange-soft:#3a2417;
-    --green:#4cc38a;
+    --bg:#0a101d;--bg-2:#0e1626;--panel:#121c2e;--panel-2:#0f192a;
+    --ink:#e9eff8;--ink-2:#b6c3d6;--ink-3:#8fa0b8;
+    --line:#2a3a54;--line-strong:#e9eff8;
+    --blue:#6ea8ff;--blue-deep:#9dc2ff;--blue-soft:#1b2f52;
+    --orange:#ff8a4c;--orange-soft:#3a2417;--green:#4cc38a;--green-soft:#143527;
+    --violet:#b79cff;--violet-soft:#2a2145;
     --grid:rgba(110,168,255,.10);
     --shadow:0 18px 45px rgba(0,0,0,.38);
   }
@@ -56,12 +38,9 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
-  margin:0;
-  background:var(--bg);
-  color:var(--ink);
+  margin:0;background:var(--bg);color:var(--ink);
   font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
-  line-height:1.55;
-  -webkit-font-smoothing:antialiased;
+  line-height:1.55;-webkit-font-smoothing:antialiased;
   padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
 }
 a{color:inherit}
@@ -69,306 +48,200 @@ button{font:inherit;min-height:40px;cursor:pointer}
 ::selection{background:var(--blue);color:#fff}
 :focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:4px}
 .wrap{width:min(1180px,100% - 40px);margin-inline:auto}
-.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
 
-/* ---------- Nav ---------- */
-.nav{
-  position:sticky;top:0;z-index:50;
-  background:color-mix(in srgb,var(--bg) 88%,transparent);
-  backdrop-filter:blur(14px);
-  border-bottom:1px solid var(--line);
-}
+/* Nav */
+.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .nav-inner{display:flex;align-items:center;gap:20px;min-height:64px}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;letter-spacing:-.02em;white-space:nowrap;padding-block:8px}
-.brand-mark{
-  width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;
-  background:var(--ink);color:var(--bg);font-family:"IBM Plex Mono",monospace;
-  font-size:13px;font-weight:600;letter-spacing:.02em;border-radius:9px;position:relative;
-}
+.brand-mark{width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;background:var(--ink);color:var(--bg);font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;border-radius:9px;position:relative}
 .brand-mark::after{content:"";position:absolute;right:-3px;top:-3px;width:9px;height:9px;border-radius:50%;background:var(--orange);border:2px solid var(--bg)}
-.brand small{display:block;font-weight:500;color:var(--ink-3);font-size:11.5px;letter-spacing:.02em}
+.brand small{display:block;font-weight:500;color:var(--ink-3);font-size:11.5px}
 .nav-links{display:flex;gap:4px;margin-left:auto;align-items:center}
-.nav-links a{
-  text-decoration:none;font-size:14.5px;font-weight:600;color:var(--ink-2);
-  padding:10px 12px;border-radius:9px;min-height:40px;display:inline-flex;align-items:center;
-}
+.nav-links a{text-decoration:none;font-size:14.5px;font-weight:600;color:var(--ink-2);padding:10px 12px;border-radius:9px;min-height:40px;display:inline-flex;align-items:center}
 .nav-links a:hover{color:var(--ink);background:var(--panel)}
-.nav-cta{
-  background:var(--blue)!important;color:#fff!important;padding-inline:18px!important;
-}
+.nav-links a.nav-projects{color:var(--blue);font-weight:800}
+.nav-cta{background:var(--blue)!important;color:#fff!important;padding-inline:18px!important}
 @media (prefers-color-scheme:dark){.nav-cta{color:#081226!important}}
-.nav-cta:hover{filter:brightness(1.08)}
 
-/* ---------- Hero ---------- */
-.hero{
-  position:relative;overflow:hidden;
-  background:
-    linear-gradient(var(--grid) 1px,transparent 1px),
-    linear-gradient(90deg,var(--grid) 1px,transparent 1px),
-    linear-gradient(180deg,var(--bg-2),var(--bg));
-  background-size:34px 34px,34px 34px,100% 100%;
-  border-bottom:1px solid var(--line);
-}
-.hero-grid{
-  display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,.75fr);
-  gap:52px;padding:72px 0 64px;align-items:center;
-}
-.status{
-  display:inline-flex;align-items:center;gap:9px;
-  font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
-  border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:8px 14px 8px 11px;
-}
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px),linear-gradient(180deg,var(--bg-2),var(--bg));background-size:34px 34px,34px 34px,100% 100%;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(320px,.8fr);gap:52px;padding:64px 0 58px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:9px;font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:8px 14px 8px 11px}
 .status .dot{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px color-mix(in srgb,var(--green) 22%,transparent)}
-h1{
-  margin:26px 0 0;font-size:clamp(52px,7.4vw,96px);line-height:.96;letter-spacing:-.045em;font-weight:900;
-}
+h1{margin:24px 0 0;font-size:clamp(48px,6.8vw,88px);line-height:.97;letter-spacing:-.045em;font-weight:900}
 h1 .surname{color:var(--blue);display:block}
-.role-line{
-  margin:26px 0 0;font-size:clamp(19px,2.4vw,25px);font-weight:700;letter-spacing:-.015em;line-height:1.3;
-}
+.role-line{margin:24px 0 0;font-size:clamp(18px,2.3vw,24px);font-weight:700;letter-spacing:-.015em;line-height:1.35}
 .role-line .sep{color:var(--orange);padding-inline:6px}
-.hero-copy{margin:18px 0 0;font-size:17.5px;color:var(--ink-2);max-width:620px}
+.hero-copy{margin:16px 0 0;font-size:17.5px;color:var(--ink-2);max-width:620px}
 .hero-copy strong{color:var(--ink)}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.btn{
-  display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:700;font-size:15.5px;
-  padding:13px 22px;border-radius:12px;border:1.5px solid var(--line-strong);min-height:48px;
-  transition:transform .15s ease,background .15s ease;
-}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:700;font-size:15.5px;padding:13px 22px;border-radius:12px;border:1.5px solid var(--line-strong);min-height:48px;transition:transform .15s ease}
 .btn:hover{transform:translateY(-2px)}
-.btn-primary{background:var(--ink);color:var(--bg)}
+.btn-primary{background:var(--orange);border-color:var(--orange);color:#fff}
 .btn-ghost{background:var(--panel);color:var(--ink)}
 .btn svg{width:17px;height:17px;flex:0 0 17px}
-.hero-meta{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:30px;font-size:14px;color:var(--ink-2);font-weight:600}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:28px;font-size:14px;color:var(--ink-2);font-weight:600}
 .hero-meta span{display:inline-flex;align-items:center;gap:7px}
 .hero-meta svg{width:16px;height:16px;color:var(--blue)}
 
-/* Spec sheet card */
-.spec{
-  background:var(--panel);border:1.5px solid var(--line-strong);border-radius:var(--radius);
-  box-shadow:8px 8px 0 var(--blue-soft),var(--shadow);overflow:hidden;position:relative;
-}
-.spec-head{
-  display:flex;justify-content:space-between;align-items:center;gap:12px;
-  padding:14px 20px;border-bottom:1px dashed var(--line);
-  font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3);
-}
-.spec-head .coords{color:var(--blue)}
-.spec-diagram{padding:20px 20px 6px}
-.spec-diagram svg{width:100%;height:auto;display:block}
-.spec-rows{padding:10px 20px 8px}
-.spec-row{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-top:1px solid var(--line);font-size:14.5px}
-.spec-row dt{color:var(--ink-3);font-weight:600;flex:0 0 auto}
-.spec-row dd{margin:0;font-weight:700;text-align:right}
-.spec-foot{
-  display:flex;align-items:center;justify-content:space-between;gap:14px;
-  padding:14px 20px 18px;border-top:1px dashed var(--line);
-}
-.barcode{display:flex;gap:2.5px;align-items:stretch;height:30px}
-.barcode i{background:var(--ink);display:block}
-.stamp{
-  font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--orange);border:2px solid var(--orange);border-radius:6px;padding:5px 10px;transform:rotate(-4deg);
-}
+/* Hero project preview */
+.preview{background:var(--panel);border:1.5px solid var(--line-strong);border-radius:var(--radius);box-shadow:8px 8px 0 var(--blue-soft),var(--shadow);overflow:hidden}
+.preview-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 20px;border-bottom:1px dashed var(--line);font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3)}
+.preview-head strong{color:var(--orange)}
+.preview-list{list-style:none;margin:0;padding:8px}
+.preview-list a{display:flex;align-items:center;gap:14px;text-decoration:none;padding:13px 12px;border-radius:12px}
+.preview-list a:hover{background:var(--panel-2)}
+.preview-num{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;color:var(--blue);background:var(--blue-soft);border-radius:8px;width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center}
+.preview-list li:nth-child(2) .preview-num{color:var(--violet);background:var(--violet-soft)}
+.preview-list li:nth-child(3) .preview-num{color:var(--orange);background:var(--orange-soft)}
+.preview-list li:nth-child(4) .preview-num{color:var(--green);background:var(--green-soft)}
+.preview-list b{display:block;font-size:15.5px;letter-spacing:-.01em;line-height:1.3}
+.preview-list small{display:block;color:var(--ink-3);font-weight:600;font-size:12.5px;margin-top:2px}
+.preview-list .arrow{margin-left:auto;color:var(--ink-3);font-weight:800}
+.preview-foot{padding:14px 20px 18px;border-top:1px dashed var(--line);display:flex;justify-content:space-between;gap:14px;align-items:center;font-size:13.5px;font-weight:700;color:var(--ink-2)}
+.preview-foot a{color:var(--blue);text-underline-offset:3px;padding-block:6px}
 
-/* ---------- Sections ---------- */
-section{padding:76px 0}
-.section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 52px;align-items:end;margin-bottom:42px}
-.kicker{
-  font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);
-  display:flex;align-items:center;gap:10px;margin:0 0 14px;
-}
+/* Sections */
+section{padding:72px 0}
+.section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 52px;align-items:end;margin-bottom:38px}
+.kicker{font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);display:flex;align-items:center;gap:10px;margin:0 0 14px}
 .kicker::before{content:"";width:26px;height:2px;background:var(--orange)}
 h2{margin:0;font-size:clamp(32px,4.4vw,50px);line-height:1.05;letter-spacing:-.035em;font-weight:850}
-.section-head p{margin:0;color:var(--ink-2);font-size:16.5px;max-width:480px;justify-self:end}
+.section-head p{margin:0;color:var(--ink-2);font-size:16.5px;max-width:500px;justify-self:end}
 
-/* Three lenses */
-.lenses{background:var(--panel);border-block:1px solid var(--line)}
-.lens-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.lens-tab{
-  text-align:left;background:var(--panel-2);border:1.5px solid var(--line);border-radius:14px;
-  padding:18px 20px;color:var(--ink);transition:border-color .15s ease,background .15s ease;
+/* Projects */
+.projects{background:var(--panel);border-bottom:1px solid var(--line);padding-top:64px}
+.filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:26px;align-items:center}
+.filter-btn{border:1.5px solid var(--line);background:var(--panel-2);color:var(--ink-2);font-weight:700;font-size:14px;border-radius:999px;padding:9px 18px;min-height:42px}
+.filter-btn:hover{border-color:var(--line-strong);color:var(--ink)}
+.filter-btn[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.filter-count{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:600;color:var(--ink-3)}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.project{
+  border:1.5px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel);
+  display:flex;flex-direction:column;transition:border-color .15s ease,transform .15s ease;
 }
+.project:hover{border-color:var(--line-strong);transform:translateY(-3px)}
+.project.featured{grid-column:span 1;border-color:var(--line-strong);box-shadow:var(--shadow)}
+.project[hidden]{display:none}
+.project-art{height:150px;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.project.featured .project-art{height:170px}
+.project-art svg{width:100%;height:100%;display:block}
+.art-blue{background:var(--blue-soft)} .art-orange{background:var(--orange-soft)}
+.art-green{background:var(--green-soft)} .art-violet{background:var(--violet-soft)}
+.project-badge{position:absolute;top:14px;left:14px;font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:5px 11px}
+.project-body{padding:24px;display:flex;flex-direction:column;flex:1}
+.project-body h3{margin:0 0 9px;font-size:21px;line-height:1.22;letter-spacing:-.02em}
+.project-body>p{margin:0;color:var(--ink-2);font-size:15px}
+.project-focus{margin:16px 0 0;padding:14px 0 0;border-top:1px dashed var(--line);font-size:14px;color:var(--ink-2)}
+.project-focus b{color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding-top:20px}
+.tag{font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;border:1px solid var(--line);background:var(--panel-2);border-radius:999px;padding:5px 11px;color:var(--ink-2)}
+.tag.hot{border-color:var(--orange);color:var(--orange);background:var(--orange-soft)}
+.projects-note{margin:26px 0 0;color:var(--ink-2);font-size:15px}
+.projects-note a{font-weight:700;color:var(--blue);text-underline-offset:3px}
+
+/* About / lenses */
+.lens-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.lens-tab{text-align:left;background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:18px 20px;color:var(--ink)}
 .lens-tab .num{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;color:var(--ink-3);letter-spacing:.08em}
 .lens-tab .name{display:block;font-size:21px;font-weight:800;letter-spacing:-.02em;margin-top:5px}
 .lens-tab .sub{display:block;font-size:13.5px;color:var(--ink-2);margin-top:3px;font-weight:500}
 .lens-tab[aria-selected="true"]{border-color:var(--line-strong);background:var(--blue-soft)}
 .lens-tab[aria-selected="true"] .num{color:var(--blue)}
-.lens-panel{
-  margin-top:14px;border:1.5px solid var(--line-strong);border-radius:var(--radius);
-  padding:34px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px;background:var(--panel-2);
-}
+.lens-panel{margin-top:14px;border:1.5px solid var(--line-strong);border-radius:var(--radius);padding:34px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px;background:var(--panel)}
 .lens-panel h3{margin:0 0 12px;font-size:26px;letter-spacing:-.025em;line-height:1.2}
 .lens-panel p{margin:0;color:var(--ink-2);font-size:16px}
 .lens-evidence{list-style:none;margin:0;padding:0;display:grid;gap:10px;align-content:start}
-.lens-evidence li{
-  display:flex;gap:11px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);
-  border-radius:11px;padding:13px 15px;font-size:14.5px;font-weight:600;
-}
+.lens-evidence li{display:flex;gap:11px;align-items:flex-start;background:var(--panel-2);border:1px solid var(--line);border-radius:11px;padding:13px 15px;font-size:14.5px;font-weight:600}
 .lens-evidence svg{width:18px;height:18px;flex:0 0 18px;color:var(--green);margin-top:2px}
 .lens-tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.tag{
-  font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;
-  border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 12px;color:var(--ink-2);
-}
-.tag.hot{border-color:var(--orange);color:var(--orange);background:var(--orange-soft)}
 
-/* Facts strip */
-.facts{display:grid;grid-template-columns:repeat(4,1fr);border:1.5px solid var(--line-strong);border-radius:var(--radius);overflow:hidden;background:var(--panel)}
-.fact{padding:26px 24px}
-.fact + .fact{border-left:1px solid var(--line)}
-.fact .big{font-size:34px;font-weight:900;letter-spacing:-.035em;line-height:1}
-.fact .big em{font-style:normal;color:var(--blue)}
-.fact p{margin:9px 0 0;font-size:13.5px;color:var(--ink-2);font-weight:600;line-height:1.45}
-
-/* Experience */
-.timeline{display:grid;gap:0;border-top:1.5px solid var(--line-strong)}
-.job{
-  display:grid;grid-template-columns:210px minmax(0,1fr) minmax(0,.9fr);gap:20px 44px;
-  padding:34px 6px;border-bottom:1px solid var(--line);align-items:start;
-}
-.job-when{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;color:var(--blue);letter-spacing:.02em;padding-top:5px}
-.job-when small{display:block;color:var(--ink-3);font-weight:500;margin-top:5px;font-size:12px}
-.job h3{margin:0;font-size:23px;letter-spacing:-.025em;line-height:1.2}
-.job .org{margin:6px 0 0;font-weight:700;color:var(--ink-2);font-size:15px}
+/* Experience, compact */
+.experience{background:var(--panel);border-block:1px solid var(--line)}
+.timeline{border-top:1.5px solid var(--line-strong)}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,1.1fr);gap:14px 40px;padding:26px 6px;border-bottom:1px solid var(--line);align-items:start}
+.job-when{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;color:var(--blue);padding-top:4px}
+.job-when small{display:block;color:var(--ink-3);font-weight:500;margin-top:4px;font-size:12px}
+.job h3{margin:0;font-size:20px;letter-spacing:-.02em;line-height:1.25}
+.job .org{margin:5px 0 0;font-weight:700;color:var(--ink-2);font-size:14.5px}
 .job .org .place{color:var(--ink-3);font-weight:600}
-.job-points{list-style:none;margin:0;padding:0;display:grid;gap:9px}
-.job-points li{position:relative;padding-left:22px;color:var(--ink-2);font-size:15.5px}
-.job-points li::before{content:"";position:absolute;left:2px;top:10px;width:7px;height:7px;border-radius:2px;background:var(--orange)}
-.job-points strong{color:var(--ink)}
-.job .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
-
-/* Case studies */
-.cases{background:var(--blue-deep);color:#eef3fd}
-@media (prefers-color-scheme:dark){.cases{background:#0d1c38}}
-.cases .kicker{color:#9dc2ff}
-.cases .section-head p{color:#c3d4f2}
-.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.case{
-  background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);
-  padding:28px;display:flex;flex-direction:column;
-}
-.case .case-no{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.1em;color:#ffb38a}
-.case h3{margin:14px 0 10px;font-size:21.5px;line-height:1.25;letter-spacing:-.02em}
-.case p{margin:0;color:#c9d8f4;font-size:15px}
-.case dl{margin:20px 0 0;display:grid;gap:12px}
-.case dt{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#8fb0e8}
-.case dd{margin:3px 0 0;font-size:14.5px;color:#e6eefc}
-.case .tags{margin-top:auto;padding-top:22px;display:flex;flex-wrap:wrap;gap:7px}
-.case .tag{background:transparent;border-color:rgba(255,255,255,.3);color:#d7e4fa}
+.job-desc{margin:0;color:var(--ink-2);font-size:15px}
+.job-desc strong{color:var(--ink)}
 
 /* Skills */
 .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .skill-card{background:var(--panel);border:1.5px solid var(--line);border-radius:var(--radius);padding:28px}
-.skill-card .icon{
-  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
-  background:var(--blue-soft);color:var(--blue);margin-bottom:18px;
-}
+.skill-card .icon{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--blue-soft);color:var(--blue);margin-bottom:18px}
 .skill-card:nth-child(2) .icon{background:var(--orange-soft);color:var(--orange)}
+.skill-card:nth-child(3) .icon{background:var(--green-soft);color:var(--green)}
 .skill-card .icon svg{width:23px;height:23px}
 .skill-card h3{margin:0 0 6px;font-size:20px;letter-spacing:-.02em}
-.skill-card>p{margin:0 0 18px;color:var(--ink-2);font-size:14.5px}
+.skill-card>p{margin:0 0 14px;color:var(--ink-2);font-size:14.5px}
 .skill-list{list-style:none;margin:0;padding:0}
 .skill-list li{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-top:1px solid var(--line);font-size:15px;font-weight:700}
-.skill-list li span{font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;color:var(--ink-3);text-transform:uppercase;letter-spacing:.05em;text-align:right;padding-top:3px}
+.skill-list li span{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;color:var(--ink-3);text-transform:uppercase;letter-spacing:.05em;text-align:right;padding-top:4px}
 
-/* Projects */
-.projects{background:var(--panel);border-block:1px solid var(--line)}
-.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.project-slot{
-  border:1.8px dashed var(--line);border-radius:var(--radius);padding:28px;min-height:230px;
-  display:flex;flex-direction:column;background:var(--panel-2);
-}
-.project-slot .slot-no{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--ink-3)}
-.project-slot h3{margin:16px 0 8px;font-size:20px;letter-spacing:-.02em;color:var(--ink-2)}
-.project-slot p{margin:0;color:var(--ink-3);font-size:14.5px}
-.project-slot .soon{
-  margin-top:auto;padding-top:20px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;
-  letter-spacing:.09em;text-transform:uppercase;color:var(--orange);display:flex;align-items:center;gap:8px;
-}
-.project-slot .soon::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--orange)}
-.projects-note{margin:22px 0 0;color:var(--ink-2);font-size:15px}
-.projects-note a{font-weight:700;color:var(--blue);text-underline-offset:3px}
-
-/* Looking for + contact */
+/* Contact */
+.contact{background:var(--blue-deep);color:#eef3fd}
+@media (prefers-color-scheme:dark){.contact{background:#0d1c38}}
+.contact .kicker{color:#9dc2ff}
 .contact-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:52px;align-items:start}
+.contact-copy{color:#c3d4f2;font-size:16.5px;margin:20px 0 0;max-width:540px}
 .target-roles{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
-.role-chip{
-  font-weight:700;font-size:14.5px;border:1.5px solid var(--line-strong);border-radius:999px;
-  padding:9px 17px;background:var(--panel);
-}
-.contact-card{
-  background:var(--ink);color:var(--bg);border-radius:var(--radius);padding:34px;box-shadow:var(--shadow);
-}
+.role-chip{font-weight:700;font-size:14.5px;border:1.5px solid rgba(255,255,255,.45);border-radius:999px;padding:9px 17px}
+.contact-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.25);border-radius:var(--radius);padding:32px}
 .contact-card h3{margin:0 0 8px;font-size:25px;letter-spacing:-.025em}
-.contact-card p{margin:0;opacity:.78;font-size:15px}
-.email-row{
-  margin-top:24px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;
-  background:color-mix(in srgb,var(--bg) 12%,transparent);border:1px solid color-mix(in srgb,var(--bg) 30%,transparent);
-  border-radius:12px;padding:10px 10px 10px 16px;
-}
-.email-row a{font-family:"IBM Plex Mono",monospace;font-size:14px;font-weight:600;text-decoration:none;word-break:break-all;margin-right:auto;padding-block:8px}
-.copy-btn{
-  border:0;border-radius:9px;background:var(--orange);color:#fff;font-weight:700;font-size:14px;padding:10px 16px;min-height:42px;
-}
-.copy-btn:hover{filter:brightness(1.08)}
-.contact-facts{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px;font-size:14.5px;font-weight:600}
-.contact-facts li{display:flex;gap:11px;align-items:flex-start}
-.contact-facts svg{width:18px;height:18px;flex:0 0 18px;color:var(--orange);margin-top:2px}
-.contact-facts span{opacity:.75;font-weight:500}
+.contact-card p{margin:0;color:#c3d4f2;font-size:15px}
+.email-row{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:10px 10px 10px 16px}
+.email-row a{font-family:"IBM Plex Mono",monospace;font-size:13.5px;font-weight:600;text-decoration:none;word-break:break-all;margin-right:auto;padding-block:8px}
+.copy-btn{border:0;border-radius:9px;background:var(--orange);color:#fff;font-weight:700;font-size:14px;padding:10px 16px;min-height:42px}
+.contact-facts{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:11px;font-size:14.5px;font-weight:600}
+.contact-facts li{display:flex;gap:11px;align-items:flex-start;color:#d7e4fa}
+.contact-facts svg{width:18px;height:18px;flex:0 0 18px;color:#ffb38a;margin-top:2px}
 
-footer{border-top:1px solid var(--line);padding:30px 0 calc(30px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+footer{padding:30px 0 calc(30px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 .footer-inner{display:flex;flex-wrap:wrap;gap:12px 30px;align-items:center;justify-content:space-between;font-size:14px;color:var(--ink-3);font-weight:600}
 .footer-inner a{color:var(--ink-2);text-decoration:none;padding-block:8px}
 .footer-inner a:hover{color:var(--blue)}
 
-/* Content is always visible; no scroll-triggered hiding, so the full
-   page reads correctly in print, screenshots and with scripts off. */
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .btn:hover{transform:none}
+  .btn:hover,.project:hover{transform:none}
 }
-
-/* Responsive */
 @media (max-width:960px){
-  .hero-grid{grid-template-columns:1fr;gap:44px;padding:52px 0 52px}
-  .spec{max-width:520px}
+  .hero-grid{grid-template-columns:1fr;gap:42px;padding:50px 0}
+  .preview{max-width:540px}
   .section-head{grid-template-columns:1fr;gap:14px}
   .section-head p{justify-self:start}
+  .project-grid{grid-template-columns:1fr 1fr}
   .lens-panel{grid-template-columns:1fr;gap:24px;padding:26px}
-  .facts{grid-template-columns:1fr 1fr}
-  .fact:nth-child(3){border-left:0}
-  .fact:nth-child(n+3){border-top:1px solid var(--line)}
-  .job{grid-template-columns:1fr;gap:12px;padding:28px 2px}
+  .job{grid-template-columns:1fr;gap:8px;padding:24px 2px}
   .job-when small{display:inline;margin-left:10px}
-  .case-grid,.skill-grid,.project-grid{grid-template-columns:1fr}
-  .case,.skill-card{padding:24px}
+  .skill-grid{grid-template-columns:1fr}
   .contact-grid{grid-template-columns:1fr;gap:36px}
   section{padding:56px 0}
 }
 @media (max-width:640px){
   .wrap{width:calc(100% - 32px)}
-  .nav-links a:not(.nav-cta){display:none}
+  .nav-links a:not(.nav-cta):not(.nav-projects){display:none}
   .brand small{display:none}
-  h1{font-size:54px}
+  h1{font-size:52px}
   .hero-copy{font-size:16.5px}
   .hero-actions .btn{flex:1 1 100%;justify-content:center}
+  .project-grid{grid-template-columns:1fr}
+  .filter-count{margin-left:0;width:100%}
   .lens-tabs{grid-template-columns:1fr}
   .lens-tab{display:flex;align-items:baseline;gap:12px;padding:15px 18px}
   .lens-tab .name{margin-top:0;font-size:18px}
   .lens-tab .sub{display:none}
-  .facts{grid-template-columns:1fr}
-  .fact + .fact{border-left:0;border-top:1px solid var(--line)}
-  .spec-row{flex-direction:column;gap:2px}
-  .spec-row dd{text-align:left}
   .contact-card{padding:26px 22px}
-  .email-row a{font-size:12.5px}
+  .email-row a{font-size:12px}
 }
 @media print{
-  .nav,.hero-actions,.copy-btn{display:none}
+  .nav,.hero-actions,.copy-btn,.filters{display:none}
   body{background:#fff}
   section{padding:36px 0}
-  .reveal{opacity:1;transform:none}
 }
 </style>
 </head>
@@ -381,11 +254,10 @@ footer{border-top:1px solid var(--line);padding:30px 0 calc(30px + max(env(safe-
       <span>Sathish Mangati<small>Mechanical Engineer · Berlin</small></span>
     </a>
     <nav class="nav-links" aria-label="Page sections">
+      <a class="nav-projects" href="#projects">Projects</a>
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
-      <a href="#work">Selected work</a>
       <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
       <a class="nav-cta" href="#contact">Contact</a>
     </nav>
   </div>
@@ -400,9 +272,9 @@ footer{border-top:1px solid var(--line);padding:30px 0 calc(30px + max(env(safe-
         <span class="status"><span class="dot" aria-hidden="true"></span>Open to opportunities in Germany</span>
         <h1>Sathish<span class="surname">Mangati</span></h1>
         <p class="role-line">Mechanical Engineer<span class="sep" aria-hidden="true">/</span>Data Analyst<span class="sep" aria-hidden="true">/</span>Quality and Production</p>
-        <p class="hero-copy">Most engineers know the product from a drawing. Most analysts know it from a spreadsheet. <strong>I have worked on both sides:</strong> building dashboards at Continental, analysing real vehicle data for my master thesis, and then fitting batteries and brake lines on the Tesla assembly line in Grünheide. That is the perspective I bring to every role.</p>
+        <p class="hero-copy">I build with data, and I have also built the product. Below are <strong>eight hands-on projects</strong> in SQL, Python and computer vision, backed by dashboard work at Continental and 18 months on the Tesla assembly line in Grünheide.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#experience">See my experience
+          <a class="btn btn-primary" href="#projects">View my projects
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m0 0 6-6m-6 6-6-6"/></svg>
           </a>
           <a class="btn btn-ghost" href="mailto:mangatisathish04@gmail.com">Email me
@@ -416,64 +288,201 @@ footer{border-top:1px solid var(--line);padding:30px 0 calc(30px + max(env(safe-
         </div>
       </div>
 
-      <aside class="spec" aria-label="Profile at a glance">
-        <div class="spec-head"><span>Profile sheet</span><span class="coords">52.52° N · 13.40° E</span></div>
-        <div class="spec-diagram" aria-hidden="true">
-          <svg viewBox="0 0 420 150" role="img">
-            <defs>
-              <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
-                <circle cx="1.6" cy="1.6" r="1.6" fill="currentColor" opacity=".18"/>
-              </pattern>
-            </defs>
-            <rect x="0" y="0" width="420" height="150" fill="url(#dots)" style="color:var(--blue)"/>
-            <!-- chassis line -->
-            <path d="M28 108 H392" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>
-            <path d="M52 108 L86 66 H150 L182 40 H268 L308 66 H356 L384 108" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>
-            <path d="M196 40 V66 M268 40 L292 66" stroke="var(--ink)" stroke-width="2.4"/>
-            <!-- battery pack -->
-            <rect x="150" y="112" width="128" height="16" rx="4" fill="var(--blue)"/>
-            <path d="M172 112v16M196 112v16M220 112v16M244 112v16" stroke="var(--panel)" stroke-width="2.4"/>
-            <!-- wheels -->
-            <circle cx="104" cy="112" r="19" fill="var(--panel)" stroke="var(--ink)" stroke-width="3.4"/>
-            <circle cx="104" cy="112" r="6" fill="var(--ink)"/>
-            <circle cx="326" cy="112" r="19" fill="var(--panel)" stroke="var(--ink)" stroke-width="3.4"/>
-            <circle cx="326" cy="112" r="6" fill="var(--ink)"/>
-            <!-- data points -->
-            <path d="M52 34 L104 20 L156 30 L214 12 L300 24 L368 10" fill="none" stroke="var(--orange)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 7"/>
-            <circle cx="104" cy="20" r="4.5" fill="var(--orange)"/>
-            <circle cx="214" cy="12" r="4.5" fill="var(--orange)"/>
-            <circle cx="368" cy="10" r="4.5" fill="var(--orange)"/>
-            <!-- inspection check -->
-            <circle cx="356" cy="52" r="13" fill="var(--panel)" stroke="var(--green)" stroke-width="2.6"/>
-            <path d="m349.5 52.5 4.5 4.5 8.5-9" fill="none" stroke="var(--green)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </div>
-        <dl class="spec-rows">
-          <div class="spec-row"><dt>Degree</dt><dd>MEng Sustainable Technology Management</dd></div>
-          <div class="spec-row"><dt>Data</dt><dd>Continental ADC, Lindau</dd></div>
-          <div class="spec-row"><dt>Production</dt><dd>Tesla Gigafactory, Grünheide</dd></div>
-          <div class="spec-row"><dt>Quality</dt><dd>BMW Group, Berlin</dd></div>
-          <div class="spec-row"><dt>Tools</dt><dd>SQL · Python · Power BI · Excel</dd></div>
-        </dl>
-        <div class="spec-foot">
-          <span class="barcode" aria-hidden="true">
-            <i style="width:3px"></i><i style="width:1.5px"></i><i style="width:5px"></i><i style="width:2px"></i><i style="width:1.5px"></i><i style="width:4px"></i><i style="width:2px"></i><i style="width:6px"></i><i style="width:1.5px"></i><i style="width:3px"></i><i style="width:2px"></i><i style="width:4.5px"></i>
-          </span>
-          <span class="stamp">Berlin, DE</span>
-        </div>
+      <aside class="preview" aria-label="Featured projects preview">
+        <div class="preview-head"><span>Start here</span><strong>8 projects</strong></div>
+        <ul class="preview-list">
+          <li><a href="#project-cohort"><span class="preview-num">01</span><span><b>Cohort Analysis</b><small>SQL · Retention and behaviour</small></span><span class="arrow" aria-hidden="true">→</span></a></li>
+          <li><a href="#project-lane"><span class="preview-num">02</span><span><b>Autonomous Vehicle Lane Detection</b><small>Python · Computer vision</small></span><span class="arrow" aria-hidden="true">→</span></a></li>
+          <li><a href="#project-housing"><span class="preview-num">03</span><span><b>SQL Housing Data Cleaning</b><small>SQL · Messy data, made usable</small></span><span class="arrow" aria-hidden="true">→</span></a></li>
+          <li><a href="#project-covid"><span class="preview-num">04</span><span><b>Real-Time COVID-19 SQL</b><small>SQL · Public health data</small></span><span class="arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+        <div class="preview-foot"><span>Plus movies, scraping, NumPy and Pandas.</span><a href="#projects">See all 8</a></div>
       </aside>
     </div>
   </div>
 
-  <!-- Three lenses -->
-  <section class="lenses" id="about" aria-labelledby="about-heading">
+  <!-- Projects -->
+  <section class="projects" id="projects" aria-labelledby="projects-heading">
     <div class="wrap">
-      <div class="section-head reveal">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Projects</p>
+          <h2 id="projects-heading">Work I have<br>actually built.</h2>
+        </div>
+        <p>Eight projects from my portfolio, covering the full path from messy raw data to a clear answer. Filter by tool, or start with the two featured pieces.</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter projects by tool">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All projects</button>
+        <button class="filter-btn" type="button" data-filter="sql" aria-pressed="false">SQL</button>
+        <button class="filter-btn" type="button" data-filter="python" aria-pressed="false">Python</button>
+        <button class="filter-btn" type="button" data-filter="vision" aria-pressed="false">Computer vision</button>
+        <span class="filter-count" id="filter-count" aria-live="polite">Showing 8 of 8</span>
+      </div>
+
+      <div class="project-grid" id="project-grid">
+
+        <article class="project featured" id="project-cohort" data-cats="sql python">
+          <div class="project-art art-blue" aria-hidden="true">
+            <svg viewBox="0 0 400 170" preserveAspectRatio="none">
+              <g fill="var(--blue)">
+                <rect x="40" y="30" width="52" height="26" rx="5" opacity=".95"/><rect x="100" y="30" width="52" height="26" rx="5" opacity=".75"/><rect x="160" y="30" width="52" height="26" rx="5" opacity=".55"/><rect x="220" y="30" width="52" height="26" rx="5" opacity=".38"/><rect x="280" y="30" width="52" height="26" rx="5" opacity=".24"/>
+                <rect x="40" y="66" width="52" height="26" rx="5" opacity=".85"/><rect x="100" y="66" width="52" height="26" rx="5" opacity=".6"/><rect x="160" y="66" width="52" height="26" rx="5" opacity=".42"/><rect x="220" y="66" width="52" height="26" rx="5" opacity=".26"/>
+                <rect x="40" y="102" width="52" height="26" rx="5" opacity=".7"/><rect x="100" y="102" width="52" height="26" rx="5" opacity=".48"/><rect x="160" y="102" width="52" height="26" rx="5" opacity=".3"/>
+              </g>
+            </svg>
+            <span class="project-badge">Featured</span>
+          </div>
+          <div class="project-body">
+            <h3>Cohort Analysis</h3>
+            <p>Grouping users by when they first appear, then tracking how each group behaves over the following periods. The classic way to see retention honestly instead of hiding behind one average.</p>
+            <p class="project-focus"><b>Focus:</b> building cohorts, comparing behaviour over time, reading the pattern in the grid.</p>
+            <div class="tags"><span class="tag hot">SQL</span><span class="tag">Python</span><span class="tag">Retention</span></div>
+          </div>
+        </article>
+
+        <article class="project featured" id="project-lane" data-cats="python vision">
+          <div class="project-art art-violet" aria-hidden="true">
+            <svg viewBox="0 0 400 170" preserveAspectRatio="none">
+              <path d="M150 170 L188 40 M250 170 L212 40" stroke="var(--violet)" stroke-width="6" stroke-linecap="round"/>
+              <path d="M200 170 L200 140 M200 118 L200 96 M200 76 L200 58" stroke="var(--panel)" stroke-width="7" stroke-linecap="round"/>
+              <path d="M60 170 L170 40 M340 170 L230 40" stroke="var(--violet)" stroke-width="2.5" stroke-dasharray="7 8" opacity=".6"/>
+              <circle cx="200" cy="34" r="9" fill="var(--orange)"/>
+            </svg>
+            <span class="project-badge">Featured</span>
+          </div>
+          <div class="project-body">
+            <h3>Autonomous Vehicle Lane Detection</h3>
+            <p>Teaching a program to find the lane markings in road imagery, the first perception problem every self-driving system has to solve before it can steer.</p>
+            <p class="project-focus"><b>Focus:</b> image processing, detecting lane lines, thinking like an automotive engineer about what the car sees.</p>
+            <div class="tags"><span class="tag hot">Python</span><span class="tag">Computer vision</span><span class="tag">Automotive</span></div>
+          </div>
+        </article>
+
+        <article class="project" id="project-housing" data-cats="sql">
+          <div class="project-art art-orange" aria-hidden="true">
+            <svg viewBox="0 0 400 170" preserveAspectRatio="none">
+              <g stroke="var(--orange)" stroke-width="5" stroke-linecap="round">
+                <path d="M70 48 H250" opacity=".45"/><path d="M70 82 H330"/><path d="M70 116 H205" opacity=".7"/>
+              </g>
+              <circle cx="318" cy="48" r="15" fill="none" stroke="var(--green)" stroke-width="5"/>
+              <path d="m310 48.5 6 6 11-12" fill="none" stroke="var(--green)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>SQL Housing Data Cleaning</h3>
+            <p>Taking a messy housing dataset and making it analysis-ready in SQL: consistent formats, missing values handled, duplicates removed, fields split into usable parts.</p>
+            <p class="project-focus"><b>Focus:</b> the unglamorous cleaning work that decides whether every later answer can be trusted.</p>
+            <div class="tags"><span class="tag hot">SQL</span><span class="tag">Data cleaning</span></div>
+          </div>
+        </article>
+
+        <article class="project" id="project-covid" data-cats="sql">
+          <div class="project-art art-green" aria-hidden="true">
+            <svg viewBox="0 0 400 170" preserveAspectRatio="none">
+              <path d="M30 140 L95 118 L150 126 L205 84 L255 92 L315 44 L372 30" fill="none" stroke="var(--green)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+              <g fill="var(--green)"><circle cx="95" cy="118" r="7"/><circle cx="205" cy="84" r="7"/><circle cx="315" cy="44" r="7"/></g>
+              <path d="M30 152 H372" stroke="var(--green)" stroke-width="2.5" opacity=".4"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>Real-Time COVID-19 SQL</h3>
+            <p>Querying live-updating COVID-19 data in SQL to follow how cases develop over time and compare the picture across places.</p>
+            <p class="project-focus"><b>Focus:</b> time-based queries, aggregations, and turning fast-moving public data into readable answers.</p>
+            <div class="tags"><span class="tag hot">SQL</span><span class="tag">Time series</span></div>
+          </div>
+        </article>
+
+        <article class="project" data-cats="python">
+          <div class="project-art art-orange" aria-hidden="true">
+            <svg viewBox="0 0 400 170" preserveAspectRatio="none">
+              <g fill="var(--orange)">
+                <circle cx="70" cy="128" r="8" opacity=".55"/><circle cx="115" cy="112" r="8" opacity=".65"/><circle cx="150" cy="118" r="8" opacity=".6"/><circle cx="190" cy="88" r="8" opacity=".8"/><circle cx="228" cy="94" r="8" opacity=".75"/><circle cx="262" cy="64" r="8"/><circle cx="305" cy="58" r="8"/><circle cx="338" cy="38" r="8"/>
+              </g>
+              <path d="M55 140 L350 30" stroke="var(--orange)" stroke-width="3.5" stroke-dasharray="8 7" opacity=".7"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>Movie Correlation with Python</h3>
+            <p>Exploring which movie attributes move together with box office performance, and which relationships are weaker than they first look.</p>
+            <p class="project-focus"><b>Focus:</b> correlation analysis, scatter plots, and not confusing correlation with cause.</p>
+            <div class="tags"><span class="tag hot">Python</span><span class="tag">Pandas</span><span class="tag">Correlation</span></div>
+          </div>
+        </article>
+
+        <article class="project" data-cats="python">
+          <div class="project-art art-blue" aria-hidden="true">
+            <svg viewBox="0 0 400 170" preserveAspectRatio="none">
+              <rect x="90" y="28" width="220" height="114" rx="12" fill="none" stroke="var(--blue)" stroke-width="5"/>
+              <path d="M90 58 H310" stroke="var(--blue)" stroke-width="4"/>
+              <g fill="var(--blue)"><circle cx="112" cy="43" r="5"/><circle cx="132" cy="43" r="5" opacity=".6"/><circle cx="152" cy="43" r="5" opacity=".35"/></g>
+              <path d="M118 86 H240 M118 112 H282" stroke="var(--blue)" stroke-width="6" stroke-linecap="round" opacity=".65"/>
+              <path d="M282 78 l14 14 m0-14-14 14" stroke="var(--orange)" stroke-width="0"/>
+              <circle cx="322" cy="122" r="17" fill="var(--orange)"/>
+              <path d="M322 113v18m0 0 7-7m-7 7-7-7" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>Amazon Web Scraping</h3>
+            <p>Collecting product data directly from Amazon pages with Python, turning web pages into a structured table that can be tracked and analysed.</p>
+            <p class="project-focus"><b>Focus:</b> scraping, parsing HTML, and building a dataset where none was offered.</p>
+            <div class="tags"><span class="tag hot">Python</span><span class="tag">Web scraping</span></div>
+          </div>
+        </article>
+
+        <article class="project" data-cats="python">
+          <div class="project-art art-violet" aria-hidden="true">
+            <svg viewBox="0 0 400 170" preserveAspectRatio="none">
+              <g fill="none" stroke="var(--violet)" stroke-width="4">
+                <rect x="95" y="30" width="210" height="110" rx="10"/>
+                <path d="M147 30v110M200 30v110M252 30v110M95 67h210M95 103h210" opacity=".55"/>
+              </g>
+              <rect x="200" y="67" width="52" height="36" fill="var(--violet)" opacity=".85"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>NumPy Fundamentals</h3>
+            <p>The building blocks under almost every Python data project: arrays, indexing, slicing and fast vectorised operations instead of slow loops.</p>
+            <p class="project-focus"><b>Focus:</b> thinking in arrays, the mental model that makes Pandas and analysis code make sense.</p>
+            <div class="tags"><span class="tag hot">Python</span><span class="tag">NumPy</span></div>
+          </div>
+        </article>
+
+        <article class="project" data-cats="python">
+          <div class="project-art art-green" aria-hidden="true">
+            <svg viewBox="0 0 400 170" preserveAspectRatio="none">
+              <g fill="var(--green)">
+                <rect x="70" y="88" width="42" height="52" rx="6" opacity=".55"/>
+                <rect x="130" y="62" width="42" height="78" rx="6" opacity=".75"/>
+                <rect x="190" y="40" width="42" height="100" rx="6"/>
+                <rect x="250" y="74" width="42" height="66" rx="6" opacity=".65"/>
+                <rect x="310" y="98" width="42" height="42" rx="6" opacity=".45"/>
+              </g>
+              <path d="M55 146 H365" stroke="var(--green)" stroke-width="3" opacity=".4"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>Pandas with Pokemon</h3>
+            <p>Learning Pandas on a dataset everyone understands: filtering, sorting, grouping and comparing Pokemon by their stats.</p>
+            <p class="project-focus"><b>Focus:</b> DataFrame fluency, groupby thinking, and asking clean questions of a table.</p>
+            <div class="tags"><span class="tag hot">Python</span><span class="tag">Pandas</span></div>
+          </div>
+        </article>
+
+      </div>
+      <p class="projects-note">More projects are in preparation. Want the story behind any of these, step by step? <a href="#contact">Ask me directly</a>, I am happy to walk through the method.</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-heading">
+    <div class="wrap">
+      <div class="section-head">
         <div>
           <p class="kicker">What makes me different</p>
           <h2 id="about-heading">Three lenses,<br>one engineer.</h2>
         </div>
-        <p>My career does not fit in one box, and that is the point. I read a dashboard and ask where the number was born on the line. I stand on the line and ask what the data would say. Choose a lens to see the evidence.</p>
+        <p>Most analysts know the product from a spreadsheet. I have also fitted its battery on the line. Choose a lens to see the evidence behind the projects above.</p>
       </div>
 
       <div class="lens-tabs" role="tablist" aria-label="Three perspectives on my experience">
@@ -496,129 +505,55 @@ footer{border-top:1px solid var(--line);padding:30px 0 calc(30px + max(env(safe-
         </div>
         <ul class="lens-evidence" id="lens-evidence"></ul>
       </div>
-
-      <div class="facts reveal" style="margin-top:44px" aria-label="Career facts">
-        <div class="fact"><div class="big">18 <em>months</em></div><p>General Assembly, Chassis 2 at Tesla Gigafactory Berlin-Brandenburg, in a 3-shift system</p></div>
-        <div class="fact"><div class="big">1 <em>year</em></div><p>Professional data work at Continental, plus SQL and Python projects and coursework since 2021</p></div>
-        <div class="fact"><div class="big">3 <em>worlds</em></div><p>Tier 1 supplier, EV manufacturer and premium OEM quality experience in Germany</p></div>
-        <div class="fact"><div class="big">2 <em>languages</em></div><p>English at professional level and conversational German for everyday work on site</p></div>
-      </div>
     </div>
   </section>
 
   <!-- Experience -->
-  <section id="experience" aria-labelledby="experience-heading">
+  <section class="experience" id="experience" aria-labelledby="experience-heading">
     <div class="wrap">
-      <div class="section-head reveal">
+      <div class="section-head">
         <div>
           <p class="kicker">Experience</p>
-          <h2 id="experience-heading">From dashboards<br>to the assembly line.</h2>
+          <h2 id="experience-heading">Where the projects<br>meet the real world.</h2>
         </div>
-        <p>Reverse chronological, exactly as it happened. Data first, then the factory floor, so I know what the numbers cost to produce.</p>
+        <p>The short version. Data work at a Tier 1 supplier, then the factory floor, so I know what the numbers cost to produce.</p>
       </div>
 
       <div class="timeline">
-        <article class="job reveal">
-          <div class="job-when">Dec 2023 to Jun 2025<small>via Manpower · 3-shift system</small></div>
+        <article class="job">
+          <div class="job-when">Dec 2023 to Jun 2025<small>via Manpower · 3-shift</small></div>
           <div>
             <h3>Production Associate, General Assembly</h3>
             <p class="org">Tesla Gigafactory Berlin-Brandenburg <span class="place">· Grünheide (Mark)</span></p>
-            <div class="tags"><span class="tag">Chassis 2</span><span class="tag">Battery fitment</span><span class="tag">Brake lines</span><span class="tag">Surface inspection</span></div>
           </div>
-          <ul class="job-points">
-            <li>Fitted the <strong>battery pack to the chassis</strong> and installed <strong>brake lines</strong> to specification, cycle after cycle, in a 3-shift production system.</li>
-            <li>Carried out <strong>surface quality checks</strong> for scratches and paint damage, catching defects before they moved downstream.</li>
-            <li>Learned first hand how small process deviations become quality escapes, and why clean production data matters.</li>
-          </ul>
+          <p class="job-desc">Fitted the <strong>battery pack to the chassis</strong>, installed <strong>brake lines</strong>, and checked surfaces for scratches and paint damage in Chassis 2, for 18 months in a 3-shift system.</p>
         </article>
 
-        <article class="job reveal">
+        <article class="job">
           <div class="job-when">Dec 2022 to Mar 2023<small>Master thesis</small></div>
           <div>
             <h3>Master Thesis, Systems Engineering</h3>
             <p class="org">Continental ADC <span class="place">· Lindau</span></p>
-            <div class="tags"><span class="tag">Python</span><span class="tag">Excel</span><span class="tag">ADAS</span><span class="tag">Vehicle data</span></div>
           </div>
-          <ul class="job-points">
-            <li>Analysed how <strong>temperature affects ADAS products</strong>, including power consumption and range.</li>
-            <li>Compared engineering expectations against <strong>real car data</strong> using Python and Excel.</li>
-            <li>Turned raw measurements into findings a systems engineering team could act on.</li>
-          </ul>
+          <p class="job-desc">Analysed how <strong>temperature affects ADAS products</strong>, including power consumption and range, checking engineering expectations against <strong>real car data</strong> with Python and Excel.</p>
         </article>
 
-        <article class="job reveal">
+        <article class="job">
           <div class="job-when">From May 2022<small>Internship</small></div>
           <div>
             <h3>Intern, Product Management</h3>
             <p class="org">Continental ADC <span class="place">· Lindau</span></p>
-            <div class="tags"><span class="tag">Power BI</span><span class="tag">Excel</span><span class="tag">Cost analysis</span><span class="tag">Reporting</span></div>
           </div>
-          <ul class="job-points">
-            <li>Built <strong>Power BI dashboards and reports</strong> for the Product Management team.</li>
-            <li>Maintained the <strong>master Excel sheet</strong> that fed the dashboards, keeping one trusted source of numbers.</li>
-            <li>Supported <strong>cost analysis</strong> and built a change-management product-flow dashboard.</li>
-          </ul>
+          <p class="job-desc">Built <strong>Power BI dashboards and reports</strong>, maintained the <strong>master Excel sheet</strong> behind them, supported cost analysis, and built a change-management product-flow dashboard.</p>
         </article>
 
-        <article class="job reveal">
+        <article class="job">
           <div class="job-when">Berlin<small>Quality control</small></div>
           <div>
             <h3>Quality Control Experience</h3>
             <p class="org">BMW Group <span class="place">· Berlin</span></p>
-            <div class="tags"><span class="tag">Quality control</span><span class="tag">Inspection</span></div>
           </div>
-          <ul class="job-points">
-            <li>Quality control work in a premium OEM environment, where <strong>surface finish and defect discipline</strong> are non-negotiable.</li>
-            <li>Reinforced the habit that runs through my career: check carefully, document clearly, escalate early.</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Selected work -->
-  <section class="cases" id="work" aria-labelledby="work-heading">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <div>
-          <p class="kicker">Selected work</p>
-          <h2 id="work-heading">Real work,<br>honestly described.</h2>
-        </div>
-        <p>Three pieces of work that show how I think. No inflated numbers, just the problem, what I did, and the tools I used.</p>
-      </div>
-
-      <div class="case-grid">
-        <article class="case reveal">
-          <span class="case-no">Case 01 · Continental</span>
-          <h3>Product dashboards people could trust</h3>
-          <p>Product Management needed current numbers without chasing spreadsheets across the team.</p>
-          <dl>
-            <div><dt>What I did</dt><dd>Built Power BI dashboards and reports, maintained the master Excel sheet behind them, and supported cost analysis.</dd></div>
-            <div><dt>Also built</dt><dd>A change-management product-flow dashboard to make product changes visible.</dd></div>
-          </dl>
-          <div class="tags"><span class="tag">Power BI</span><span class="tag">Excel</span><span class="tag">Cost analysis</span></div>
-        </article>
-
-        <article class="case reveal">
-          <span class="case-no">Case 02 · Master thesis</span>
-          <h3>Temperature, power and range in ADAS</h3>
-          <p>How does temperature change the behaviour of ADAS products, and what does that do to power consumption and range?</p>
-          <dl>
-            <div><dt>What I did</dt><dd>Analysed the effects with Python and Excel, checking engineering assumptions against real car data.</dd></div>
-            <div><dt>Setting</dt><dd>Systems Engineering team at Continental ADC, Lindau.</dd></div>
-          </dl>
-          <div class="tags"><span class="tag">Python</span><span class="tag">Excel</span><span class="tag">ADAS</span></div>
-        </article>
-
-        <article class="case reveal">
-          <span class="case-no">Case 03 · Tesla</span>
-          <h3>Quality at line speed, Chassis 2</h3>
-          <p>On a moving line, quality is a decision you make in seconds, hundreds of times per shift.</p>
-          <dl>
-            <div><dt>What I did</dt><dd>Fitted batteries to chassis, installed brake lines, and checked surfaces for scratches and paint damage.</dd></div>
-            <div><dt>What it taught me</dt><dd>Where defects are really born, and why the data behind them must be clean.</dd></div>
-          </dl>
-          <div class="tags"><span class="tag">General Assembly</span><span class="tag">Inspection</span><span class="tag">3-shift</span></div>
+          <p class="job-desc">Quality control in a premium OEM environment, where <strong>surface finish and defect discipline</strong> are non-negotiable. Check carefully, document clearly, escalate early.</p>
         </article>
       </div>
     </div>
@@ -627,16 +562,16 @@ footer{border-top:1px solid var(--line);padding:30px 0 calc(30px + max(env(safe-
   <!-- Skills -->
   <section id="skills" aria-labelledby="skills-heading">
     <div class="wrap">
-      <div class="section-head reveal">
+      <div class="section-head">
         <div>
           <p class="kicker">Skills</p>
           <h2 id="skills-heading">Tools I use,<br>levels I can defend.</h2>
         </div>
-        <p>Every skill here is labelled by how I have actually used it. In an interview, I can walk through each one with a real example.</p>
+        <p>Every skill is labelled by how I have actually used it, in the projects above or on the job. In an interview I can walk through each one with a real example.</p>
       </div>
 
       <div class="skill-grid">
-        <article class="skill-card reveal">
+        <article class="skill-card">
           <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></div>
           <h3>Data and BI</h3>
           <p>From raw tables to dashboards a manager can read in one minute.</p>
@@ -649,7 +584,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 calc(30px + max(env(safe-
           </ul>
         </article>
 
-        <article class="skill-card reveal">
+        <article class="skill-card">
           <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M8.5 11l2 2 3.5-4"/></svg></div>
           <h3>Engineering and quality</h3>
           <p>Mechanical engineering judgement, applied where the product is built.</p>
@@ -662,7 +597,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 calc(30px + max(env(safe-
           </ul>
         </article>
 
-        <article class="skill-card reveal">
+        <article class="skill-card">
           <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg></div>
           <h3>Education and languages</h3>
           <p>An engineering degree with a sustainability and management focus.</p>
@@ -678,48 +613,13 @@ footer{border-top:1px solid var(--line);padding:30px 0 calc(30px + max(env(safe-
     </div>
   </section>
 
-  <!-- Projects -->
-  <section class="projects" id="projects" aria-labelledby="projects-heading">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <div>
-          <p class="kicker">Projects</p>
-          <h2 id="projects-heading">New projects<br>are on the way.</h2>
-        </div>
-        <p>This space is reserved for hands-on projects I am preparing now. Each one will show the question, the data, the method and what I found.</p>
-      </div>
-
-      <div class="project-grid">
-        <article class="project-slot reveal">
-          <span class="slot-no">Project 01</span>
-          <h3>SQL analysis project</h3>
-          <p>A structured SQL and PostgreSQL analysis, documented from raw data to final answer.</p>
-          <span class="soon">In preparation</span>
-        </article>
-        <article class="project-slot reveal">
-          <span class="slot-no">Project 02</span>
-          <h3>Python data project</h3>
-          <p>A Python project cleaning and analysing a real dataset, with the method explained step by step.</p>
-          <span class="soon">In preparation</span>
-        </article>
-        <article class="project-slot reveal">
-          <span class="slot-no">Project 03</span>
-          <h3>Power BI dashboard</h3>
-          <p>An interactive Power BI dashboard built the way I built them at Continental, for a clear audience.</p>
-          <span class="soon">In preparation</span>
-        </article>
-      </div>
-      <p class="projects-note">Want to see the work behind the titles today? Start with my <a href="#work">selected work</a> above, or <a href="#contact">ask me directly</a>.</p>
-    </div>
-  </section>
-
   <!-- Contact -->
-  <section id="contact" aria-labelledby="contact-heading">
+  <section class="contact" id="contact" aria-labelledby="contact-heading">
     <div class="wrap contact-grid">
-      <div class="reveal">
+      <div>
         <p class="kicker">Next step</p>
         <h2 id="contact-heading">Looking for someone who speaks both data and production?</h2>
-        <p style="color:var(--ink-2);font-size:16.5px;margin:20px 0 0;max-width:540px">I am based in Berlin and open to permanent roles across Germany. These are the directions where my mix of skills fits best:</p>
+        <p class="contact-copy">I am based in Berlin and open to permanent roles across Germany. These are the directions where my mix of projects and experience fits best:</p>
         <div class="target-roles">
           <span class="role-chip">Data Analyst</span>
           <span class="role-chip">Quality Engineer / Technician</span>
@@ -728,7 +628,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 calc(30px + max(env(safe-
         </div>
       </div>
 
-      <div class="contact-card reveal">
+      <div class="contact-card">
         <h3>Let us talk</h3>
         <p>The fastest way to reach me is email. I reply personally.</p>
         <div class="email-row">
@@ -736,9 +636,9 @@ footer{border-top:1px solid var(--line);padding:30px 0 calc(30px + max(env(safe-
           <button class="copy-btn" id="copy-email" type="button">Copy email</button>
         </div>
         <ul class="contact-facts">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><span><strong style="color:var(--bg)">Berlin, Germany.</strong> Open to roles across Germany.</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><span><strong style="color:var(--bg)">Authorised to work in Germany.</strong> No visa sponsorship needed.</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><span><strong style="color:var(--bg)">English and German.</strong> Professional English, conversational German.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><span><strong>Berlin, Germany.</strong> Open to roles across Germany.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><span><strong>Authorised to work in Germany.</strong> No visa sponsorship needed.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><span><strong>English and German.</strong> Professional English, conversational German.</span></li>
         </ul>
       </div>
     </div>
@@ -750,9 +650,9 @@ footer{border-top:1px solid var(--line);padding:30px 0 calc(30px + max(env(safe-
   <div class="wrap footer-inner">
     <span>© 2026 Sathish Mangati · Berlin</span>
     <span>
+      <a href="#projects">Projects</a> ·
       <a href="#about">About</a> ·
       <a href="#experience">Experience</a> ·
-      <a href="#projects">Projects</a> ·
       <a href="mailto:mangatisathish04@gmail.com">Email</a>
     </span>
   </div>
@@ -762,16 +662,39 @@ footer{border-top:1px solid var(--line);padding:30px 0 calc(30px + max(env(safe-
 (function(){
   var checkSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>';
 
+  /* Project filters */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll(".filter-btn"));
+  var projects = Array.prototype.slice.call(document.querySelectorAll(".project"));
+  var countEl = document.getElementById("filter-count");
+
+  function applyFilter(key){
+    var shown = 0;
+    projects.forEach(function(card){
+      var cats = (card.getAttribute("data-cats") || "").split(" ");
+      var match = key === "all" || cats.indexOf(key) !== -1;
+      card.hidden = !match;
+      if(match) shown++;
+    });
+    countEl.textContent = "Showing " + shown + " of " + projects.length;
+    filterBtns.forEach(function(btn){
+      btn.setAttribute("aria-pressed", btn.getAttribute("data-filter") === key ? "true" : "false");
+    });
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener("click", function(){ applyFilter(btn.getAttribute("data-filter")); });
+  });
+
+  /* Three lenses */
   var lenses = {
     data: {
       title: "I turn messy operational data into decisions.",
-      text: "At Continental ADC in Lindau I worked inside Product Management, not in a back room. I built the Power BI dashboards the team read, maintained the master Excel sheet behind them, and supported cost analysis. For my master thesis I used Python and Excel to test how temperature affects ADAS products against real car data. I know what a number means because I have had to defend it.",
+      text: "At Continental ADC in Lindau I worked inside Product Management, not in a back room. I built the Power BI dashboards the team read, maintained the master Excel sheet behind them, and supported cost analysis. For my master thesis I used Python and Excel to test how temperature affects ADAS products against real car data. The projects above are where I keep those skills sharp.",
       tools: ["Power BI", "SQL", "PostgreSQL", "Python", "Excel"],
       evidence: [
         "Power BI dashboards and reports for Product Management at Continental",
         "Master Excel sheet feeding the dashboards, one trusted source",
         "Change-management product-flow dashboard",
-        "Python analysis of ADAS temperature, power and range data"
+        "Eight portfolio projects in SQL, Python and computer vision"
       ]
     },
     quality: {
@@ -841,6 +764,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 calc(30px + max(env(safe-
 
   renderLens("data");
 
+  /* Copy email */
   var copyBtn = document.getElementById("copy-email");
   copyBtn.addEventListener("click", function(){
     var email = "mangatisathish04@gmail.com";
@@ -864,21 +788,6 @@ footer{border-top:1px solid var(--line);padding:30px 0 calc(30px + max(env(safe-
       document.body.removeChild(ta);
     }
   });
-
-  var revealEls = document.querySelectorAll(".reveal");
-  if("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches){
-    var observer = new IntersectionObserver(function(entries){
-      entries.forEach(function(entry){
-        if(entry.isIntersecting){
-          entry.target.classList.add("in");
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    revealEls.forEach(function(el){ observer.observe(el); });
-  } else {
-    revealEls.forEach(function(el){ el.classList.add("in"); });
-  }
 })();
 </script>
 </body>
